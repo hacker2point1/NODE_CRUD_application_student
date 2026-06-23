@@ -1,4 +1,5 @@
 const mongoose = require("mongoose");
+const { type } = require("../utils/employeeValidation");
 
 const schema = mongoose.Schema;
 
@@ -36,6 +37,11 @@ const StudentSchema = new mongoose.Schema(
       type: String,
       required: true,
     },
+    password:
+    {
+      type:String,
+      require:true
+    }
   },
   {
     timestamps: true,

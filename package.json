@@ -1,7 +1,7 @@
 {
   "name": "crud_application_student",
   "version": "1.0.0",
-  "description": "this is crud application of student data",
+  "description": "this is crud application of student data with joi validation and authentication, for the joi validation is is in the user part not in the student part - for now",
   "license": "ISC",
   "author": "suryadeb",
   "type": "commonjs",
@@ -12,10 +12,15 @@
     "dev": "nodemon app.js"
   },
   "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.10.0",
     "dotenv": "^17.4.2",
     "ejs": "^5.0.2",
     "express": "^5.2.1",
+    "joi": "^18.2.1",
+    "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.6.2",
+    "multer": "^2.2.0",
     "nodemon": "^3.1.14"
   }
 }
